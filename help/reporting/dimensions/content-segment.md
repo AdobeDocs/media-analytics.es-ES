@@ -17,10 +17,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # Segmento de contenido
@@ -34,7 +34,7 @@ El back-end de medios calcula el segmento de contenido a partir de los valores d
 | Sistema de informes | Fuente |
 | --- | --- |
 | Adobe Analytics | Se recopila automáticamente a partir de los datos de contexto `a.media.segment` cuando [[!UICONTROL Media Core]](/help/reporting/setup/analytics-reporting.md) está habilitado. |
-| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/es/docs/experience-platform/xdm/data-types/session-details-reporting) |
+| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/data-types/session-details-reporting) |
 | Fuentes de datos | `videosegment`, `post_videosegment` |
 | Audience Manager | `c_contextdata.a.media.segment` |
 
@@ -44,4 +44,4 @@ El back-end de medios calcula el segmento de contenido a partir de los valores d
 
 ## Elementos de dimensión
 
-Cada elemento es un intervalo de cadenas que cubre los valores del cabezal de reproducción vistos durante una sesión (por ejemplo, `[0-5]`, `[5-10]`, `[10-15]`). La granularidad se fija en cinco minutos.
+Cada elemento es un rango de cadenas cuyos límites son los valores mínimos y máximos del cabezal de reproducción vistos durante la sesión de reproducción.
